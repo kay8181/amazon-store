@@ -23,7 +23,7 @@ public class Main {
         for (Product product : productList) {
             System.out.println(product.getName() + " " + product.getPrice());
         }
-
+  //
         }
 
 }
